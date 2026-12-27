@@ -30,7 +30,7 @@ With less noise, the result gets closer to the true line.
 
 # Plot1
 ![Fitted line over noisy data](plot1.png)
-#Plot2
+# Plot2
 ![Fitted line over noisy data](plot2.png)
 
 ## How to run
