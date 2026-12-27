@@ -46,7 +46,3 @@ values, I can measure the error and check that the model works.
 I also learned that bugs can be silent: a wrong line of code gave a
 wrong plot with no error message, so I check results visually and with
 data whose answer I already know.
-
-## Next steps
-- Try it on real data with pandas
-- Compare with `np.linalg.lstsq` and `np.polyfit`
