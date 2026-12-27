@@ -23,8 +23,8 @@ the function recovers it:
 
 | Noise (std) | C (true: 3) | D (true: 2) |
 |---|---|---|
-| 1 | 2.55 | 2.02 |
-| 0.01 | 3.00 | 2.00 |
+| 1 | ≈2.55 | ≈2.02 |
+| 0.01 | ≈3.00 | ≈2.00 |
 
 With less noise, the result gets closer to the true line.
 
